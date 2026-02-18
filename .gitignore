@@ -1,0 +1,14 @@
+/gd/
+/Resources/
+/Wav/
+/次元网单游戏店/
+/4546c09718dc3506c0cb357e6c0635e2.zip
+/D3DX81ab.dll
+/ec4efdf2fdcdcde4779958e8bba9aa89.zip
+/GameList_GameOfMir.Dat
+*.zip
+*.dat
+*.ini
+*.exe
+*.txt
+.idea/
